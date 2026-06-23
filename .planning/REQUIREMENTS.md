@@ -90,8 +90,38 @@
 
 | REQ-ID | Phase |
 |--------|-------|
-| (pending roadmap) | — |
+| SITE-01 | Phase 3 |
+| SITE-02 | Phase 3 |
+| SITE-03 | Phase 3 |
+| SITE-04 | Phase 3 |
+| SITE-05 | Phase 3 |
+| SITE-06 | Phase 3 |
+| DESIGN-01 | Phase 3 |
+| DESIGN-02 | Phase 3 |
+| DESIGN-03 | Phase 3 |
+| CONV-01 | Phase 3 |
+| CONV-02 | Phase 3 |
+| CONV-03 | Phase 3 |
+| CONV-04 | Phase 3 |
+| SEO-01 | Phase 4 |
+| SEO-02 | Phase 4 |
+| SEO-03 | Phase 4 |
+| SEO-04 | Phase 4 |
+| DATA-01 | Phase 2 |
+| DATA-02 | Phase 2 |
+| ADMIN-01 | Phase 5 |
+| ADMIN-02 | Phase 5 |
+| ADMIN-03 | Phase 6 |
+| ADMIN-04 | Phase 5 |
+| ARCH-01 | Phase 2 |
+| DEPLOY-01 | Phase 7 |
+| DEPLOY-02 | Phase 7 |
+
+**Coverage:** 26/26 v1 requirements mapped, each to exactly one phase.
+
+*Note: Phase 1 (Foundation + Hostinger Confirmation) closes no v1 REQ-ID directly; it is the enabling foundation for the backend, admin, and deploy phases and resolves the Hostinger plan gate.*
 
 ---
 
 *Requirements defined: 2026-06-23*
+*Traceability mapped: 2026-06-23 (roadmap)*
