@@ -2,15 +2,18 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
+current_phase: 01
+current_phase_name: Foundation + Hostinger Confirmation
 status: executing
-stopped_at: Phase 1 context gathered
-last_updated: "2026-06-25T20:23:05.146Z"
-last_activity: 2026-06-25 -- Phase 1 planning complete
+stopped_at: Completed 01-01-PLAN.md (Nuxt foundation + modules)
+last_updated: "2026-06-25T20:33:35.170Z"
+last_activity: 2026-06-25
+last_activity_desc: Phase 01 execution started
 progress:
   total_phases: 7
   completed_phases: 0
   total_plans: 2
-  completed_plans: 0
+  completed_plans: 1
   percent: 0
 ---
 
@@ -21,14 +24,14 @@ progress:
 See: .planning/PROJECT.md (updated 2026-06-23)
 
 **Core value:** Uma página linda, rápida e bem encontrada no Google que converte visitantes em agendamentos via WhatsApp.
-**Current focus:** Phase 1 — Foundation + Hostinger Confirmation
+**Current focus:** Phase 01 — Foundation + Hostinger Confirmation
 
 ## Current Position
 
-Phase: 1 of 7 (Foundation + Hostinger Confirmation)
-Plan: 0 of TBD in current phase
+Phase: 01 (Foundation + Hostinger Confirmation) — EXECUTING
+Plan: 2 of 2
 Status: Ready to execute
-Last activity: 2026-06-25 -- Phase 1 planning complete
+Last activity: 2026-06-25 -- Phase 01 execution started
 
 Progress: [░░░░░░░░░░] 0%
 
@@ -52,6 +55,7 @@ Progress: [░░░░░░░░░░] 0%
 - Trend: —
 
 *Updated after each plan completion*
+| Phase 01 P01 | 6m28s | 2 tasks | 29 files |
 
 ## Accumulated Context
 
@@ -64,6 +68,9 @@ Recent decisions affecting current work:
 - Single deployable: marketing site (SSR/swr) + admin SPA (ssr:false) in one Nuxt app; all SQL in `server/utils/repositories/`
 - Booking is WhatsApp-only in v1; ARCH-01 is an architectural seam only (duration_min/slug/active + stubbed bookings repo + useWhatsApp() switch) — no booking phase
 - Prices are not shown on the site; services are admin-editable without price display (ADMIN-02)
+- [Phase ?]: Used @theme static (not plain @theme) in main.css to prevent FOUC on gold primary colors
+- [Phase ?]: runtimeConfig DB vars at top level only (not under .public) — ASVS V14 compliance
+- [Phase ?]: ESLint flat config (eslint.config.mjs) chosen for @nuxt/eslint compatibility
 
 ### Pending Todos
 
@@ -86,6 +93,6 @@ Items acknowledged and carried forward from previous milestone close:
 
 ## Session Continuity
 
-Last session: 2026-06-23T21:05:27.293Z
-Stopped at: Phase 1 context gathered
-Resume file: .planning/phases/01-foundation-hostinger-confirmation/01-CONTEXT.md
+Last session: 2026-06-25T20:33:35.164Z
+Stopped at: Completed 01-01-PLAN.md (Nuxt foundation + modules)
+Resume file: None
