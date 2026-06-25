@@ -31,7 +31,10 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. A local dev MySQL connection succeeds from the Nuxt app over a configured pool
   3. `nuxt.config.ts` declares the agreed modules and `routeRules` (`/` swr, `/admin/**` ssr:false, `/api/admin/**` not indexed)
   4. The project directory structure (`app/`, `server/`, `db/migrations/`, `public/uploads/`) exists and the app boots
-**Plans**: TBD
+**Plans**: 2 plans
+Plans:
+- [ ] 01-01-PLAN.md — Module install + nuxt.config + theme tokens + directory scaffold + brand assets
+- [ ] 01-02-PLAN.md — DB pool plugin + drizzle config + dev env files + Hostinger checklist (human gate)
 **Research flag**: YES — confirm Hostinger plan tier, exact managed-Node capabilities, and MySQL `max_user_connections` before exiting this phase (primary SSR stack is the confirmed path; do NOT block on plan tier — verify, do not gate).
 
 ### Phase 2: Data Layer + Public API
@@ -114,7 +117,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation + Hostinger Confirmation | 0/TBD | Not started | - |
+| 1. Foundation + Hostinger Confirmation | 0/2 | Not started | - |
 | 2. Data Layer + Public API | 0/TBD | Not started | - |
 | 3. Marketing Site (SSR, Design, WhatsApp) | 0/TBD | Not started | - |
 | 4. SEO, Performance & Structured Data | 0/TBD | Not started | - |
