@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+/* Gold primary scale — #D4AF37 is the 500 anchor.
+   Adjacent shades derived for full 50-950 coverage. */
+@theme static {
+  --color-primary-50:  #fdf8e1;
+  --color-primary-100: #fbedb7;
+  --color-primary-200: #f7e08a;
+  --color-primary-300: #f0d05c;
+  --color-primary-400: #e5c23a;
+  --color-primary-500: #d4af37;   /* brand gold */
+  --color-primary-600: #b8952a;
+  --color-primary-700: #9a7920;
+  --color-primary-800: #7c5e17;
+  --color-primary-900: #5e4510;
+  --color-primary-950: #3d2b08;
+
+  /* Typography */
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body:    'Outfit', system-ui, sans-serif;
+}
+
+/* Semantic override: which shade Nuxt UI uses for interactive elements */
+:root {
+  --ui-primary: var(--ui-color-primary-500);  /* gold 500 in light mode */
+  font-family: var(--font-body);
+}
+
+.dark {
+  --ui-primary: var(--ui-color-primary-400);  /* gold 400 in dark mode */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
