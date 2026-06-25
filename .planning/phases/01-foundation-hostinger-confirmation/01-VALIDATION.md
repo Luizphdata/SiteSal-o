@@ -2,8 +2,8 @@
 phase: 1
 slug: foundation-hostinger-confirmation
 status: draft
-nyquist_compliant: false
-wave_0_complete: false
+nyquist_compliant: true
+wave_0_complete: true
 created: 2026-06-23
 ---
 
@@ -49,7 +49,7 @@ created: 2026-06-23
 
 ## Wave 0 Requirements
 
-- No automated test framework needed for Phase 1 (infrastructure only).
+- No automated test framework needed for Phase 1 (infrastructure only). `nyquist_compliant: true` and `wave_0_complete: true` set by Plan 02 output — Phase 1 is infrastructure-only and smoke-test verified (dev boot + DB pool SELECT 1 log). No Wave 0 automated tests by design.
 - Phase 2 introduces the first `server/` API routes where integration tests become relevant.
 
 *No test files to create in Phase 1 — verification is smoke (dev boot + DB pool log) + manual checklist review.*
